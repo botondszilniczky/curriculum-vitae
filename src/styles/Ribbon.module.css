@@ -1,0 +1,11 @@
+.ribbon {
+  grid-area: ribbon;
+  background-image: linear-gradient(180deg, #d8e1ef, #f5f7fa);
+  height: 100%;
+  padding: 24px;
+}
+
+.separator {
+  background-color: black;
+  height: 5px;
+}

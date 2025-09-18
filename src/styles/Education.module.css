@@ -1,0 +1,8 @@
+.education {
+    line-height: 1;
+}
+
+.education p {
+    margin-block-start: 0.5rem;
+    margin-block-end: 0;
+}
